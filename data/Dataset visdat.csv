@@ -1,0 +1,1194 @@
+Id_Observasi,Tanggal,Jam_Pengamatan,Nama_Cafe,Id_Meja,Kapasitas_Meja,Jumlah_Pengunjung,Ketersediaan_Stopkontak,Rasio_Okupansi,Status_Okupansi
+OBS-0001,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0002,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0003,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M003,4,1,Ada,"25,00%",Under estimated
+OBS-0004,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M004,2,0,Tidak,"0,00%",Unused
+OBS-0005,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M005,2,0,Tidak,"0,00%",Unused
+OBS-0006,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M006,2,0,Tidak,"0,00%",Unused
+OBS-0007,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0008,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M008,2,0,Tidak,"0,00%",Unused
+OBS-0009,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M009,2,1,Tidak,"50,00%",Optimal
+OBS-0010,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0011,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0012,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M012,4,2,Ada,"50,00%",Optimal
+OBS-0013,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M013,4,2,Ada,"50,00%",Optimal
+OBS-0014,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0015,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0016,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M016,2,0,Tidak,"0,00%",Unused
+OBS-0017,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M017,4,2,Ada,"50,00%",Optimal
+OBS-0018,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M018,4,2,Ada,"50,00%",Optimal
+OBS-0019,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0020,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M020,4,2,Ada,"50,00%",Optimal
+OBS-0021,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0022,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0023,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M023,4,2,Ada,"50,00%",Optimal
+OBS-0024,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0025,11-Okt-2026,19.00,Kopi Kenangan Km. 7,M025,4,3,Ada,"75,00%",Optimal
+OBS-0026,11-Okt-2026,19.15,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0027,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0028,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M003,4,0,Ada,"0,00%",Unused
+OBS-0029,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M004,2,0,Tidak,"0,00%",Unused
+OBS-0030,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0031,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M006,2,0,Tidak,"0,00%",Unused
+OBS-0032,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0033,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M008,2,0,Tidak,"0,00%",Unused
+OBS-0034,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M009,2,1,Tidak,"50,00%",Optimal
+OBS-0035,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0036,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0037,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M012,4,0,Ada,"0,00%",Unused
+OBS-0038,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M013,4,2,Ada,"50,00%",Optimal
+OBS-0039,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M014,2,2,Tidak,"100,00%",Optimal
+OBS-0040,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M015,2,1,Tidak,"50,00%",Optimal
+OBS-0041,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M016,2,0,Tidak,"0,00%",Unused
+OBS-0042,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M017,4,0,Ada,"0,00%",Unused
+OBS-0043,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M018,4,2,Ada,"50,00%",Optimal
+OBS-0044,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0045,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M020,4,2,Ada,"50,00%",Optimal
+OBS-0046,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0047,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0048,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M023,4,2,Ada,"50,00%",Optimal
+OBS-0049,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0050,11-Okt-2026,19.30,Kopi Kenangan Km. 7,M025,4,3,Ada,"75,00%",Optimal
+OBS-0051,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0052,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0053,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M003,4,0,Ada,"0,00%",Unused
+OBS-0054,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M004,2,0,Tidak,"0,00%",Unused
+OBS-0055,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0056,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M006,2,0,Tidak,"0,00%",Unused
+OBS-0057,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0058,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M008,2,0,Tidak,"0,00%",Unused
+OBS-0059,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M009,2,0,Tidak,"0,00%",Unused
+OBS-0060,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0061,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0062,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M012,4,1,Ada,"25,00%",Under estimated
+OBS-0063,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M013,4,2,Ada,"50,00%",Optimal
+OBS-0064,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0065,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0066,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M016,2,0,Tidak,"0,00%",Unused
+OBS-0067,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M017,4,2,Ada,"50,00%",Optimal
+OBS-0068,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0069,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0070,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M020,4,2,Ada,"50,00%",Optimal
+OBS-0071,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0072,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0073,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M023,4,2,Ada,"50,00%",Optimal
+OBS-0074,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0075,11-Okt-2026,19.45,Kopi Kenangan Km. 7,M025,4,3,Ada,"75,00%",Optimal
+OBS-0076,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0077,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0078,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M003,4,2,Ada,"50,00%",Optimal
+OBS-0079,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M004,2,0,Tidak,"0,00%",Unused
+OBS-0080,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0081,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M006,2,0,Tidak,"0,00%",Unused
+OBS-0082,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0083,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M008,2,0,Tidak,"0,00%",Unused
+OBS-0084,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M009,2,0,Tidak,"0,00%",Unused
+OBS-0085,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0086,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0087,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M012,4,1,Ada,"25,00%",Under estimated
+OBS-0088,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M013,4,2,Ada,"50,00%",Optimal
+OBS-0089,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0090,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0091,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M016,2,0,Tidak,"0,00%",Unused
+OBS-0092,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M017,4,2,Ada,"50,00%",Optimal
+OBS-0093,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0094,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0095,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M020,4,2,Ada,"50,00%",Optimal
+OBS-0096,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0097,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0098,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M023,4,1,Ada,"25,00%",Under estimated
+OBS-0099,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0100,11-Okt-2026,20.00,Kopi Kenangan Km. 7,M025,4,1,Ada,"25,00%",Under estimated
+OBS-0101,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0102,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0103,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M003,4,2,Ada,"50,00%",Optimal
+OBS-0104,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M004,2,0,Tidak,"0,00%",Unused
+OBS-0105,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0106,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M006,2,1,Tidak,"50,00%",Optimal
+OBS-0107,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0108,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M008,2,1,Tidak,"50,00%",Optimal
+OBS-0109,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M009,2,0,Tidak,"0,00%",Unused
+OBS-0110,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0111,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0112,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M012,4,1,Ada,"25,00%",Under estimated
+OBS-0113,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M013,4,2,Ada,"50,00%",Optimal
+OBS-0114,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M014,2,1,Tidak,"50,00%",Optimal
+OBS-0115,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0116,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M016,2,0,Tidak,"0,00%",Unused
+OBS-0117,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M017,4,3,Ada,"75,00%",Optimal
+OBS-0118,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0119,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0120,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M020,4,2,Ada,"50,00%",Optimal
+OBS-0121,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0122,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0123,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M023,4,2,Ada,"50,00%",Optimal
+OBS-0124,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0125,11-Okt-2026,20.15,Kopi Kenangan Km. 7,M025,4,1,Ada,"25,00%",Under estimated
+OBS-0126,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0127,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0128,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M003,4,2,Ada,"50,00%",Optimal
+OBS-0129,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M004,2,0,Tidak,"0,00%",Unused
+OBS-0130,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0131,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M006,2,1,Tidak,"50,00%",Optimal
+OBS-0132,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0133,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M008,2,0,Tidak,"0,00%",Unused
+OBS-0134,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M009,2,1,Tidak,"50,00%",Optimal
+OBS-0135,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0136,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0137,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M012,4,2,Ada,"50,00%",Optimal
+OBS-0138,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M013,4,4,Ada,"100,00%",Optimal
+OBS-0139,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0140,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0141,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M016,2,2,Tidak,"100,00%",Optimal
+OBS-0142,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M017,4,4,Ada,"100,00%",Optimal
+OBS-0143,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0144,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0145,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M020,4,2,Ada,"50,00%",Optimal
+OBS-0146,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0147,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0148,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M023,4,2,Ada,"50,00%",Optimal
+OBS-0149,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0150,11-Okt-2026,20.30,Kopi Kenangan Km. 7,M025,4,4,Ada,"100,00%",Optimal
+OBS-0151,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0152,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0153,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M003,4,2,Ada,"50,00%",Optimal
+OBS-0154,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M004,2,0,Tidak,"0,00%",Unused
+OBS-0155,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0156,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M006,2,1,Tidak,"50,00%",Optimal
+OBS-0157,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0158,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M008,2,0,Tidak,"0,00%",Unused
+OBS-0159,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M009,2,0,Tidak,"0,00%",Unused
+OBS-0160,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0161,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0162,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M012,4,2,Ada,"50,00%",Optimal
+OBS-0163,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M013,4,4,Ada,"100,00%",Optimal
+OBS-0164,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0165,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0166,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M016,2,2,Tidak,"100,00%",Optimal
+OBS-0167,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M017,4,4,Ada,"100,00%",Optimal
+OBS-0168,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0169,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0170,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M020,4,2,Ada,"50,00%",Optimal
+OBS-0171,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M021,4,0,Ada,"0,00%",Unused
+OBS-0172,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0173,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M023,4,2,Ada,"50,00%",Optimal
+OBS-0174,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0175,11-Okt-2026,20.45,Kopi Kenangan Km. 7,M025,4,4,Ada,"100,00%",Optimal
+OBS-0176,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0177,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M002,4,1,Ada,"25,00%",Under estimated
+OBS-0178,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M003,4,2,Ada,"50,00%",Optimal
+OBS-0179,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M004,2,1,Tidak,"50,00%",Optimal
+OBS-0180,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M005,2,0,Tidak,"0,00%",Unused
+OBS-0181,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M006,2,1,Tidak,"50,00%",Optimal
+OBS-0182,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0183,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M008,2,1,Tidak,"50,00%",Optimal
+OBS-0184,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M009,2,0,Tidak,"0,00%",Unused
+OBS-0185,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0186,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0187,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M012,4,2,Ada,"50,00%",Optimal
+OBS-0188,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M013,4,2,Ada,"50,00%",Optimal
+OBS-0189,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0190,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0191,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M016,2,2,Tidak,"100,00%",Optimal
+OBS-0192,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M017,4,4,Ada,"100,00%",Optimal
+OBS-0193,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0194,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0195,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M020,4,3,Ada,"75,00%",Optimal
+OBS-0196,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M021,4,1,Ada,"25,00%",Under estimated
+OBS-0197,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0198,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M023,4,2,Ada,"50,00%",Optimal
+OBS-0199,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0200,11-Okt-2026,21.00,Kopi Kenangan Km. 7,M025,4,4,Ada,"100,00%",Optimal
+OBS-0201,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0202,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0203,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M003,4,2,Ada,"50,00%",Optimal
+OBS-0204,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M004,2,1,Tidak,"50,00%",Optimal
+OBS-0205,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0206,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M006,2,1,Tidak,"50,00%",Optimal
+OBS-0207,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0208,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M008,2,1,Tidak,"50,00%",Optimal
+OBS-0209,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M009,2,0,Tidak,"0,00%",Unused
+OBS-0210,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0211,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0212,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M012,4,2,Ada,"50,00%",Optimal
+OBS-0213,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M013,4,4,Ada,"100,00%",Optimal
+OBS-0214,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0215,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0216,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M016,2,0,Tidak,"0,00%",Unused
+OBS-0217,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M017,4,4,Ada,"100,00%",Optimal
+OBS-0218,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0219,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0220,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M020,4,1,Ada,"25,00%",Under estimated
+OBS-0221,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0222,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0223,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M023,4,2,Ada,"50,00%",Optimal
+OBS-0224,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0225,11-Okt-2026,21.15,Kopi Kenangan Km. 7,M025,4,4,Ada,"100,00%",Optimal
+OBS-0226,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0227,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0228,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M003,4,2,Ada,"50,00%",Optimal
+OBS-0229,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M004,2,1,Tidak,"50,00%",Optimal
+OBS-0230,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0231,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M006,2,1,Tidak,"50,00%",Optimal
+OBS-0232,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0233,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M008,2,0,Tidak,"0,00%",Unused
+OBS-0234,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M009,2,1,Tidak,"50,00%",Optimal
+OBS-0235,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0236,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0237,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M012,4,2,Ada,"50,00%",Optimal
+OBS-0238,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M013,4,4,Ada,"100,00%",Optimal
+OBS-0239,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0240,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0241,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M016,2,0,Tidak,"0,00%",Unused
+OBS-0242,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M017,4,4,Ada,"100,00%",Optimal
+OBS-0243,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0244,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0245,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M020,4,1,Ada,"25,00%",Under estimated
+OBS-0246,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0247,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0248,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M023,4,2,Ada,"50,00%",Optimal
+OBS-0249,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0250,11-Okt-2026,21.30,Kopi Kenangan Km. 7,M025,4,4,Ada,"100,00%",Optimal
+OBS-0251,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0252,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0253,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M003,4,1,Ada,"25,00%",Under estimated
+OBS-0254,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M004,2,1,Tidak,"50,00%",Optimal
+OBS-0255,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0256,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M006,2,1,Tidak,"50,00%",Optimal
+OBS-0257,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0258,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M008,2,1,Tidak,"50,00%",Optimal
+OBS-0259,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M009,2,0,Tidak,"0,00%",Unused
+OBS-0260,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0261,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0262,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M012,4,2,Ada,"50,00%",Optimal
+OBS-0263,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M013,4,4,Ada,"100,00%",Optimal
+OBS-0264,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0265,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0266,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M016,2,2,Tidak,"100,00%",Optimal
+OBS-0267,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M017,4,4,Ada,"100,00%",Optimal
+OBS-0268,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M018,4,2,Ada,"50,00%",Optimal
+OBS-0269,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0270,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M020,4,1,Ada,"25,00%",Under estimated
+OBS-0271,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0272,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0273,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M023,4,2,Ada,"50,00%",Optimal
+OBS-0274,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0275,11-Okt-2026,21.45,Kopi Kenangan Km. 7,M025,4,4,Ada,"100,00%",Optimal
+OBS-0276,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0277,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M002,4,1,Ada,"25,00%",Under estimated
+OBS-0278,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M003,4,2,Ada,"50,00%",Optimal
+OBS-0279,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M004,2,0,Tidak,"0,00%",Unused
+OBS-0280,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0281,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M006,2,1,Tidak,"50,00%",Optimal
+OBS-0282,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0283,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M008,2,1,Tidak,"50,00%",Optimal
+OBS-0284,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M009,2,0,Tidak,"0,00%",Unused
+OBS-0285,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0286,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0287,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M012,4,2,Ada,"50,00%",Optimal
+OBS-0288,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M013,4,2,Ada,"50,00%",Optimal
+OBS-0289,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0290,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0291,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M016,2,2,Tidak,"100,00%",Optimal
+OBS-0292,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M017,4,4,Ada,"100,00%",Optimal
+OBS-0293,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0294,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0295,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M020,4,2,Ada,"50,00%",Optimal
+OBS-0296,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0297,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0298,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M023,4,3,Ada,"75,00%",Optimal
+OBS-0299,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0300,11-Okt-2026,22.00,Kopi Kenangan Km. 7,M025,4,4,Ada,"100,00%",Optimal
+OBS-0301,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0302,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0303,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M003,4,1,Ada,"25,00%",Under estimated
+OBS-0304,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M004,2,1,Tidak,"50,00%",Optimal
+OBS-0305,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0306,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M006,2,1,Tidak,"50,00%",Optimal
+OBS-0307,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0308,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M008,2,2,Tidak,"100,00%",Optimal
+OBS-0309,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M009,2,1,Tidak,"50,00%",Optimal
+OBS-0310,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0311,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0312,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M012,4,2,Ada,"50,00%",Optimal
+OBS-0313,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M013,4,2,Ada,"50,00%",Optimal
+OBS-0314,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0315,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0316,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M016,2,1,Tidak,"50,00%",Optimal
+OBS-0317,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M017,4,4,Ada,"100,00%",Optimal
+OBS-0318,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0319,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0320,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M020,4,1,Ada,"25,00%",Under estimated
+OBS-0321,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M021,4,2,Ada,"50,00%",Optimal
+OBS-0322,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0323,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M023,4,4,Ada,"100,00%",Optimal
+OBS-0324,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0325,11-Okt-2026,22.15,Kopi Kenangan Km. 7,M025,4,2,Ada,"50,00%",Optimal
+OBS-0326,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M001,4,1,Ada,"25,00%",Under estimated
+OBS-0327,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M002,4,2,Ada,"50,00%",Optimal
+OBS-0328,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M003,4,1,Ada,"25,00%",Under estimated
+OBS-0329,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M004,2,1,Tidak,"50,00%",Optimal
+OBS-0330,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M005,2,1,Tidak,"50,00%",Optimal
+OBS-0331,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M006,2,1,Tidak,"50,00%",Optimal
+OBS-0332,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M007,2,1,Tidak,"50,00%",Optimal
+OBS-0333,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M008,2,2,Tidak,"100,00%",Optimal
+OBS-0334,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M009,2,0,Tidak,"0,00%",Unused
+OBS-0335,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M010,2,1,Ada,"50,00%",Optimal
+OBS-0336,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M011,2,1,Ada,"50,00%",Optimal
+OBS-0337,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M012,4,2,Ada,"50,00%",Optimal
+OBS-0338,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M013,4,2,Ada,"50,00%",Optimal
+OBS-0339,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M014,2,0,Tidak,"0,00%",Unused
+OBS-0340,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M015,2,0,Tidak,"0,00%",Unused
+OBS-0341,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M016,2,2,Tidak,"100,00%",Optimal
+OBS-0342,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M017,4,2,Ada,"50,00%",Optimal
+OBS-0343,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M018,4,1,Ada,"25,00%",Under estimated
+OBS-0344,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M019,4,2,Ada,"50,00%",Optimal
+OBS-0345,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M020,4,1,Ada,"25,00%",Under estimated
+OBS-0346,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M021,4,3,Ada,"75,00%",Optimal
+OBS-0347,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M022,4,4,Ada,"100,00%",Optimal
+OBS-0348,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M023,4,4,Ada,"100,00%",Optimal
+OBS-0349,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M024,4,1,Ada,"25,00%",Under estimated
+OBS-0350,11-Okt-2026,22.30,Kopi Kenangan Km. 7,M025,4,2,Ada,"50,00%",Optimal
+OBS-0351,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M026,4,1,Ada,"25,00%",Under estimated
+OBS-0352,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M027,4,2,Ada,"50,00%",Optimal
+OBS-0353,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M028,4,0,Ada,"0,00%",Unused
+OBS-0354,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M029,4,1,Ada,"25,00%",Under estimated
+OBS-0355,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M030,2,0,Tidak,"0,00%",Unused
+OBS-0356,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M031,2,0,Tidak,"0,00%",Unused
+OBS-0357,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M032,2,0,Tidak,"0,00%",Unused
+OBS-0358,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M033,2,0,Tidak,"0,00%",Unused
+OBS-0359,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M034,2,0,Tidak,"0,00%",Unused
+OBS-0360,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M035,4,2,Ada,"50,00%",Optimal
+OBS-0361,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M036,4,3,Ada,"75,00%",Optimal
+OBS-0362,13-Nov-2026,19.00,Kopi Kenangan Km. 7,M037,4,1,Ada,"25,00%",Under estimated
+OBS-0363,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M026,4,2,Ada,"50,00%",Optimal
+OBS-0364,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M027,4,2,Ada,"50,00%",Optimal
+OBS-0365,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M028,4,1,Ada,"25,00%",Under estimated
+OBS-0366,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M029,4,0,Ada,"0,00%",Unused
+OBS-0367,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M030,2,0,Tidak,"0,00%",Unused
+OBS-0368,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M031,2,0,Tidak,"0,00%",Unused
+OBS-0369,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M032,2,0,Tidak,"0,00%",Unused
+OBS-0370,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M033,2,0,Tidak,"0,00%",Unused
+OBS-0371,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M034,2,0,Tidak,"0,00%",Unused
+OBS-0372,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M035,4,2,Ada,"50,00%",Optimal
+OBS-0373,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M036,4,3,Ada,"75,00%",Optimal
+OBS-0374,13-Nov-2026,19.15,Kopi Kenangan Km. 7,M037,4,1,Ada,"25,00%",Under estimated
+OBS-0375,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M026,4,2,Ada,"50,00%",Optimal
+OBS-0376,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M027,4,2,Ada,"50,00%",Optimal
+OBS-0377,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M028,4,1,Ada,"25,00%",Under estimated
+OBS-0378,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M029,4,0,Ada,"0,00%",Unused
+OBS-0379,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M030,2,0,Tidak,"0,00%",Unused
+OBS-0380,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M031,2,0,Tidak,"0,00%",Unused
+OBS-0381,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M032,2,0,Tidak,"0,00%",Unused
+OBS-0382,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M033,2,0,Tidak,"0,00%",Unused
+OBS-0383,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M034,2,0,Tidak,"0,00%",Unused
+OBS-0384,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M035,4,3,Ada,"75,00%",Optimal
+OBS-0385,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M036,4,2,Ada,"50,00%",Optimal
+OBS-0386,13-Nov-2026,19.30,Kopi Kenangan Km. 7,M037,4,1,Ada,"25,00%",Under estimated
+OBS-0387,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M026,4,2,Ada,"50,00%",Optimal
+OBS-0388,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M027,4,2,Ada,"50,00%",Optimal
+OBS-0389,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M028,4,0,Ada,"0,00%",Unused
+OBS-0390,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M029,4,1,Ada,"25,00%",Under estimated
+OBS-0391,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M030,2,0,Tidak,"0,00%",Unused
+OBS-0392,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M031,2,0,Tidak,"0,00%",Unused
+OBS-0393,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M032,2,0,Tidak,"0,00%",Unused
+OBS-0394,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M033,2,0,Tidak,"0,00%",Unused
+OBS-0395,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M034,2,0,Tidak,"0,00%",Unused
+OBS-0396,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M035,4,3,Ada,"75,00%",Optimal
+OBS-0397,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M036,4,2,Ada,"50,00%",Optimal
+OBS-0398,13-Nov-2026,19.45,Kopi Kenangan Km. 7,M037,4,1,Ada,"25,00%",Under estimated
+OBS-0399,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M026,4,2,Ada,"50,00%",Optimal
+OBS-0400,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M027,4,2,Ada,"50,00%",Optimal
+OBS-0401,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M028,4,1,Ada,"25,00%",Under estimated
+OBS-0402,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M029,4,1,Ada,"25,00%",Under estimated
+OBS-0403,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M030,2,0,Tidak,"0,00%",Unused
+OBS-0404,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M031,2,0,Tidak,"0,00%",Unused
+OBS-0405,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M032,2,0,Tidak,"0,00%",Unused
+OBS-0406,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M033,2,0,Tidak,"0,00%",Unused
+OBS-0407,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M034,2,0,Tidak,"0,00%",Unused
+OBS-0408,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M035,4,3,Ada,"75,00%",Optimal
+OBS-0409,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M036,4,2,Ada,"50,00%",Optimal
+OBS-0410,13-Nov-2026,20.00,Kopi Kenangan Km. 7,M037,4,1,Ada,"25,00%",Under estimated
+OBS-0411,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M026,4,2,Ada,"50,00%",Optimal
+OBS-0412,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M027,4,2,Ada,"50,00%",Optimal
+OBS-0413,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M028,4,1,Ada,"25,00%",Under estimated
+OBS-0414,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M029,4,1,Ada,"25,00%",Under estimated
+OBS-0415,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M030,2,0,Tidak,"0,00%",Unused
+OBS-0416,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M031,2,0,Tidak,"0,00%",Unused
+OBS-0417,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M032,2,0,Tidak,"0,00%",Unused
+OBS-0418,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M033,2,1,Tidak,"50,00%",Optimal
+OBS-0419,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M034,2,0,Tidak,"0,00%",Unused
+OBS-0420,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M035,4,3,Ada,"75,00%",Optimal
+OBS-0421,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M036,4,2,Ada,"50,00%",Optimal
+OBS-0422,13-Nov-2026,20.15,Kopi Kenangan Km. 7,M037,4,1,Ada,"25,00%",Under estimated
+OBS-0423,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M026,4,2,Ada,"50,00%",Optimal
+OBS-0424,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M027,4,2,Ada,"50,00%",Optimal
+OBS-0425,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M028,4,1,Ada,"25,00%",Under estimated
+OBS-0426,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M029,4,1,Ada,"25,00%",Under estimated
+OBS-0427,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M030,2,0,Tidak,"0,00%",Unused
+OBS-0428,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M031,2,0,Tidak,"0,00%",Unused
+OBS-0429,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M032,2,0,Tidak,"0,00%",Unused
+OBS-0430,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M033,2,1,Tidak,"50,00%",Optimal
+OBS-0431,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M034,2,0,Tidak,"0,00%",Unused
+OBS-0432,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M035,4,3,Ada,"75,00%",Optimal
+OBS-0433,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M036,4,2,Ada,"50,00%",Optimal
+OBS-0434,13-Nov-2026,20.30,Kopi Kenangan Km. 7,M037,4,3,Ada,"75,00%",Optimal
+OBS-0435,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M026,4,2,Ada,"50,00%",Optimal
+OBS-0436,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M027,4,2,Ada,"50,00%",Optimal
+OBS-0437,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M028,4,1,Ada,"25,00%",Under estimated
+OBS-0438,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M029,4,2,Ada,"50,00%",Optimal
+OBS-0439,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M030,2,0,Tidak,"0,00%",Unused
+OBS-0440,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M031,2,0,Tidak,"0,00%",Unused
+OBS-0441,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M032,2,0,Tidak,"0,00%",Unused
+OBS-0442,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M033,2,0,Tidak,"0,00%",Unused
+OBS-0443,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M034,2,0,Tidak,"0,00%",Unused
+OBS-0444,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M035,4,3,Ada,"75,00%",Optimal
+OBS-0445,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M036,4,2,Ada,"50,00%",Optimal
+OBS-0446,13-Nov-2026,20.45,Kopi Kenangan Km. 7,M037,4,3,Ada,"75,00%",Optimal
+OBS-0447,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M026,4,2,Ada,"50,00%",Optimal
+OBS-0448,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M027,4,2,Ada,"50,00%",Optimal
+OBS-0449,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M028,4,1,Ada,"25,00%",Under estimated
+OBS-0450,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M029,4,2,Ada,"50,00%",Optimal
+OBS-0451,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M030,2,0,Tidak,"0,00%",Unused
+OBS-0452,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M031,2,0,Tidak,"0,00%",Unused
+OBS-0453,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M032,2,0,Tidak,"0,00%",Unused
+OBS-0454,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M033,2,0,Tidak,"0,00%",Unused
+OBS-0455,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M034,2,0,Tidak,"0,00%",Unused
+OBS-0456,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M035,4,3,Ada,"75,00%",Optimal
+OBS-0457,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M036,4,2,Ada,"50,00%",Optimal
+OBS-0458,13-Nov-2026,21.00,Kopi Kenangan Km. 7,M037,4,3,Ada,"75,00%",Optimal
+OBS-0459,14-Nov-2026,12.30,1815,M038,4,2,Ada,"50,00%",Optimal
+OBS-0460,14-Nov-2026,12.30,1815,M039,4,2,Ada,"50,00%",Optimal
+OBS-0461,14-Nov-2026,12.30,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-0462,14-Nov-2026,12.30,1815,M041,4,2,Ada,"50,00%",Optimal
+OBS-0463,14-Nov-2026,12.30,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0464,14-Nov-2026,12.30,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0465,14-Nov-2026,12.30,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0466,14-Nov-2026,12.30,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0467,14-Nov-2026,12.30,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0468,14-Nov-2026,12.30,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0469,14-Nov-2026,12.30,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0470,14-Nov-2026,12.30,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0471,14-Nov-2026,12.30,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0472,14-Nov-2026,12.30,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0473,14-Nov-2026,12.30,1815,M052,8,0,Ada,"0,00%",Unused
+OBS-0474,14-Nov-2026,12.30,1815,M053,8,8,Ada,"100,00%",Optimal
+OBS-0475,14-Nov-2026,12.30,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0476,14-Nov-2026,12.45,1815,M038,4,2,Ada,"50,00%",Optimal
+OBS-0477,14-Nov-2026,12.45,1815,M039,4,2,Ada,"50,00%",Optimal
+OBS-0478,14-Nov-2026,12.45,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-0479,14-Nov-2026,12.45,1815,M041,4,2,Ada,"50,00%",Optimal
+OBS-0480,14-Nov-2026,12.45,1815,M042,4,1,Ada,"25,00%",Under estimated
+OBS-0481,14-Nov-2026,12.45,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0482,14-Nov-2026,12.45,1815,M044,4,3,Ada,"75,00%",Optimal
+OBS-0483,14-Nov-2026,12.45,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0484,14-Nov-2026,12.45,1815,M046,4,2,Ada,"50,00%",Optimal
+OBS-0485,14-Nov-2026,12.45,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0486,14-Nov-2026,12.45,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0487,14-Nov-2026,12.45,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0488,14-Nov-2026,12.45,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0489,14-Nov-2026,12.45,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0490,14-Nov-2026,12.45,1815,M052,8,0,Ada,"0,00%",Unused
+OBS-0491,14-Nov-2026,12.45,1815,M053,8,8,Ada,"100,00%",Optimal
+OBS-0492,14-Nov-2026,12.45,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0493,14-Nov-2026,13.00,1815,M038,4,2,Ada,"50,00%",Optimal
+OBS-0494,14-Nov-2026,13.00,1815,M039,4,2,Ada,"50,00%",Optimal
+OBS-0495,14-Nov-2026,13.00,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-0496,14-Nov-2026,13.00,1815,M041,4,2,Ada,"50,00%",Optimal
+OBS-0497,14-Nov-2026,13.00,1815,M042,4,1,Ada,"25,00%",Under estimated
+OBS-0498,14-Nov-2026,13.00,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0499,14-Nov-2026,13.00,1815,M044,4,3,Ada,"75,00%",Optimal
+OBS-0500,14-Nov-2026,13.00,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0501,14-Nov-2026,13.00,1815,M046,4,2,Ada,"50,00%",Optimal
+OBS-0502,14-Nov-2026,13.00,1815,M047,2,1,Tidak,"50,00%",Optimal
+OBS-0503,14-Nov-2026,13.00,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0504,14-Nov-2026,13.00,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0505,14-Nov-2026,13.00,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0506,14-Nov-2026,13.00,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0507,14-Nov-2026,13.00,1815,M052,8,0,Ada,"0,00%",Unused
+OBS-0508,14-Nov-2026,13.00,1815,M053,8,8,Ada,"100,00%",Optimal
+OBS-0509,14-Nov-2026,13.00,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0510,14-Nov-2026,13.15,1815,M038,4,2,Ada,"50,00%",Optimal
+OBS-0511,14-Nov-2026,13.15,1815,M039,4,2,Ada,"50,00%",Optimal
+OBS-0512,14-Nov-2026,13.15,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-0513,14-Nov-2026,13.15,1815,M041,4,1,Ada,"25,00%",Under estimated
+OBS-0514,14-Nov-2026,13.15,1815,M042,4,1,Ada,"25,00%",Under estimated
+OBS-0515,14-Nov-2026,13.15,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0516,14-Nov-2026,13.15,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0517,14-Nov-2026,13.15,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0518,14-Nov-2026,13.15,1815,M046,4,3,Ada,"75,00%",Optimal
+OBS-0519,14-Nov-2026,13.15,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0520,14-Nov-2026,13.15,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0521,14-Nov-2026,13.15,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0522,14-Nov-2026,13.15,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0523,14-Nov-2026,13.15,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0524,14-Nov-2026,13.15,1815,M052,8,0,Ada,"0,00%",Unused
+OBS-0525,14-Nov-2026,13.15,1815,M053,8,6,Ada,"75,00%",Optimal
+OBS-0526,14-Nov-2026,13.15,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0527,14-Nov-2026,13.30,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-0528,14-Nov-2026,13.30,1815,M039,4,2,Ada,"50,00%",Optimal
+OBS-0529,14-Nov-2026,13.30,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-0530,14-Nov-2026,13.30,1815,M041,4,2,Ada,"50,00%",Optimal
+OBS-0531,14-Nov-2026,13.30,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0532,14-Nov-2026,13.30,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0533,14-Nov-2026,13.30,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0534,14-Nov-2026,13.30,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0535,14-Nov-2026,13.30,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0536,14-Nov-2026,13.30,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0537,14-Nov-2026,13.30,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0538,14-Nov-2026,13.30,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0539,14-Nov-2026,13.30,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0540,14-Nov-2026,13.30,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0541,14-Nov-2026,13.30,1815,M052,8,0,Ada,"0,00%",Unused
+OBS-0542,14-Nov-2026,13.30,1815,M053,8,5,Ada,"62,50%",Optimal
+OBS-0543,14-Nov-2026,13.30,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0544,14-Nov-2026,13.45,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-0545,14-Nov-2026,13.45,1815,M039,4,2,Ada,"50,00%",Optimal
+OBS-0546,14-Nov-2026,13.45,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-0547,14-Nov-2026,13.45,1815,M041,4,2,Ada,"50,00%",Optimal
+OBS-0548,14-Nov-2026,13.45,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0549,14-Nov-2026,13.45,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0550,14-Nov-2026,13.45,1815,M044,4,3,Ada,"75,00%",Optimal
+OBS-0551,14-Nov-2026,13.45,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0552,14-Nov-2026,13.45,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0553,14-Nov-2026,13.45,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0554,14-Nov-2026,13.45,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0555,14-Nov-2026,13.45,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0556,14-Nov-2026,13.45,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0557,14-Nov-2026,13.45,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0558,14-Nov-2026,13.45,1815,M052,8,4,Ada,"50,00%",Optimal
+OBS-0559,14-Nov-2026,13.45,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0560,14-Nov-2026,13.45,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0561,14-Nov-2026,14.00,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-0562,14-Nov-2026,14.00,1815,M039,4,2,Ada,"50,00%",Optimal
+OBS-0563,14-Nov-2026,14.00,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-0564,14-Nov-2026,14.00,1815,M041,4,2,Ada,"50,00%",Optimal
+OBS-0565,14-Nov-2026,14.00,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0566,14-Nov-2026,14.00,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0567,14-Nov-2026,14.00,1815,M044,4,3,Ada,"75,00%",Optimal
+OBS-0568,14-Nov-2026,14.00,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0569,14-Nov-2026,14.00,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0570,14-Nov-2026,14.00,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0571,14-Nov-2026,14.00,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0572,14-Nov-2026,14.00,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0573,14-Nov-2026,14.00,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0574,14-Nov-2026,14.00,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0575,14-Nov-2026,14.00,1815,M052,8,3,Ada,"37,50%",Under estimated
+OBS-0576,14-Nov-2026,14.00,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0577,14-Nov-2026,14.00,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0578,14-Nov-2026,14.15,1815,M038,4,2,Ada,"50,00%",Optimal
+OBS-0579,14-Nov-2026,14.15,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0580,14-Nov-2026,14.15,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-0581,14-Nov-2026,14.15,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0582,14-Nov-2026,14.15,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0583,14-Nov-2026,14.15,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0584,14-Nov-2026,14.15,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0585,14-Nov-2026,14.15,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0586,14-Nov-2026,14.15,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0587,14-Nov-2026,14.15,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0588,14-Nov-2026,14.15,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0589,14-Nov-2026,14.15,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0590,14-Nov-2026,14.15,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0591,14-Nov-2026,14.15,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0592,14-Nov-2026,14.15,1815,M052,8,3,Ada,"37,50%",Under estimated
+OBS-0593,14-Nov-2026,14.15,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0594,14-Nov-2026,14.15,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0595,14-Nov-2026,14.30,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-0596,14-Nov-2026,14.30,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0597,14-Nov-2026,14.30,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-0598,14-Nov-2026,14.30,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0599,14-Nov-2026,14.30,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0600,14-Nov-2026,14.30,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0601,14-Nov-2026,14.30,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0602,14-Nov-2026,14.30,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0603,14-Nov-2026,14.30,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0604,14-Nov-2026,14.30,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0605,14-Nov-2026,14.30,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0606,14-Nov-2026,14.30,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0607,14-Nov-2026,14.30,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0608,14-Nov-2026,14.30,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0609,14-Nov-2026,14.30,1815,M052,8,3,Ada,"37,50%",Under estimated
+OBS-0610,14-Nov-2026,14.30,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0611,14-Nov-2026,14.30,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0612,14-Nov-2026,14.45,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-0613,14-Nov-2026,14.45,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0614,14-Nov-2026,14.45,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-0615,14-Nov-2026,14.45,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0616,14-Nov-2026,14.45,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0617,14-Nov-2026,14.45,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0618,14-Nov-2026,14.45,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0619,14-Nov-2026,14.45,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0620,14-Nov-2026,14.45,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0621,14-Nov-2026,14.45,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0622,14-Nov-2026,14.45,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0623,14-Nov-2026,14.45,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0624,14-Nov-2026,14.45,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0625,14-Nov-2026,14.45,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0626,14-Nov-2026,14.45,1815,M052,8,4,Ada,"50,00%",Optimal
+OBS-0627,14-Nov-2026,14.45,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0628,14-Nov-2026,14.45,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0629,14-Nov-2026,15.00,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-0630,14-Nov-2026,15.00,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0631,14-Nov-2026,15.00,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-0632,14-Nov-2026,15.00,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0633,14-Nov-2026,15.00,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0634,14-Nov-2026,15.00,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0635,14-Nov-2026,15.00,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0636,14-Nov-2026,15.00,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0637,14-Nov-2026,15.00,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0638,14-Nov-2026,15.00,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0639,14-Nov-2026,15.00,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0640,14-Nov-2026,15.00,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0641,14-Nov-2026,15.00,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0642,14-Nov-2026,15.00,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0643,14-Nov-2026,15.00,1815,M052,8,3,Ada,"37,50%",Under estimated
+OBS-0644,14-Nov-2026,15.00,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0645,14-Nov-2026,15.00,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0646,14-Nov-2026,15.15,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-0647,14-Nov-2026,15.15,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0648,14-Nov-2026,15.15,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-0649,14-Nov-2026,15.15,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0650,14-Nov-2026,15.15,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0651,14-Nov-2026,15.15,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0652,14-Nov-2026,15.15,1815,M044,4,3,Ada,"75,00%",Optimal
+OBS-0653,14-Nov-2026,15.15,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0654,14-Nov-2026,15.15,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0655,14-Nov-2026,15.15,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0656,14-Nov-2026,15.15,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0657,14-Nov-2026,15.15,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0658,14-Nov-2026,15.15,1815,M050,4,2,Ada,"50,00%",Optimal
+OBS-0659,14-Nov-2026,15.15,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0660,14-Nov-2026,15.15,1815,M052,8,3,Ada,"37,50%",Under estimated
+OBS-0661,14-Nov-2026,15.15,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0662,14-Nov-2026,15.15,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0663,14-Nov-2026,15.30,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-0664,14-Nov-2026,15.30,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0665,14-Nov-2026,15.30,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-0666,14-Nov-2026,15.30,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0667,14-Nov-2026,15.30,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0668,14-Nov-2026,15.30,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0669,14-Nov-2026,15.30,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0670,14-Nov-2026,15.30,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0671,14-Nov-2026,15.30,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0672,14-Nov-2026,15.30,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0673,14-Nov-2026,15.30,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0674,14-Nov-2026,15.30,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0675,14-Nov-2026,15.30,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0676,14-Nov-2026,15.30,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0677,14-Nov-2026,15.30,1815,M052,8,5,Ada,"62,50%",Optimal
+OBS-0678,14-Nov-2026,15.30,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0679,14-Nov-2026,15.30,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0680,14-Nov-2026,15.45,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-0681,14-Nov-2026,15.45,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0682,14-Nov-2026,15.45,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-0683,14-Nov-2026,15.45,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0684,14-Nov-2026,15.45,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0685,14-Nov-2026,15.45,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0686,14-Nov-2026,15.45,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0687,14-Nov-2026,15.45,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0688,14-Nov-2026,15.45,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0689,14-Nov-2026,15.45,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0690,14-Nov-2026,15.45,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0691,14-Nov-2026,15.45,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0692,14-Nov-2026,15.45,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0693,14-Nov-2026,15.45,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0694,14-Nov-2026,15.45,1815,M052,8,5,Ada,"62,50%",Optimal
+OBS-0695,14-Nov-2026,15.45,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0696,14-Nov-2026,15.45,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0697,14-Nov-2026,16.00,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-0698,14-Nov-2026,16.00,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0699,14-Nov-2026,16.00,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-0700,14-Nov-2026,16.00,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0701,14-Nov-2026,16.00,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0702,14-Nov-2026,16.00,1815,M043,4,0,Ada,"0,00%",Unused
+OBS-0703,14-Nov-2026,16.00,1815,M044,4,0,Ada,"0,00%",Unused
+OBS-0704,14-Nov-2026,16.00,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0705,14-Nov-2026,16.00,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0706,14-Nov-2026,16.00,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0707,14-Nov-2026,16.00,1815,M048,4,4,Ada,"100,00%",Optimal
+OBS-0708,14-Nov-2026,16.00,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0709,14-Nov-2026,16.00,1815,M050,4,2,Ada,"50,00%",Optimal
+OBS-0710,14-Nov-2026,16.00,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0711,14-Nov-2026,16.00,1815,M052,8,5,Ada,"62,50%",Optimal
+OBS-0712,14-Nov-2026,16.00,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0713,14-Nov-2026,16.00,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0714,22-Nov-2026,17.15,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0715,22-Nov-2026,17.15,Kubiek,M056,4,3,Ada,"75,00%",Optimal
+OBS-0716,22-Nov-2026,17.15,Kubiek,M057,5,0,Tidak,"0,00%",Unused
+OBS-0717,22-Nov-2026,17.15,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0718,22-Nov-2026,17.15,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0719,22-Nov-2026,17.15,Kubiek,M060,4,1,Ada,"25,00%",Under estimated
+OBS-0720,22-Nov-2026,17.15,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0721,22-Nov-2026,17.15,Kubiek,M062,4,1,Ada,"25,00%",Under estimated
+OBS-0722,22-Nov-2026,17.30,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0723,22-Nov-2026,17.30,Kubiek,M056,4,3,Ada,"75,00%",Optimal
+OBS-0724,22-Nov-2026,17.30,Kubiek,M057,5,0,Tidak,"0,00%",Unused
+OBS-0725,22-Nov-2026,17.30,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0726,22-Nov-2026,17.30,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0727,22-Nov-2026,17.30,Kubiek,M060,4,1,Ada,"25,00%",Under estimated
+OBS-0728,22-Nov-2026,17.30,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0729,22-Nov-2026,17.30,Kubiek,M062,4,1,Ada,"25,00%",Under estimated
+OBS-0730,22-Nov-2026,17.45,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0731,22-Nov-2026,17.45,Kubiek,M056,4,4,Ada,"100,00%",Optimal
+OBS-0732,22-Nov-2026,17.45,Kubiek,M057,5,1,Tidak,"20,00%",Under estimated
+OBS-0733,22-Nov-2026,17.45,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0734,22-Nov-2026,17.45,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0735,22-Nov-2026,17.45,Kubiek,M060,4,1,Ada,"25,00%",Under estimated
+OBS-0736,22-Nov-2026,17.45,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0737,22-Nov-2026,17.45,Kubiek,M062,4,1,Ada,"25,00%",Under estimated
+OBS-0738,22-Nov-2026,18.00,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0739,22-Nov-2026,18.00,Kubiek,M056,4,4,Ada,"100,00%",Optimal
+OBS-0740,22-Nov-2026,18.00,Kubiek,M057,5,1,Tidak,"20,00%",Under estimated
+OBS-0741,22-Nov-2026,18.00,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0742,22-Nov-2026,18.00,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0743,22-Nov-2026,18.00,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0744,22-Nov-2026,18.00,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0745,22-Nov-2026,18.00,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0746,22-Nov-2026,18.15,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0747,22-Nov-2026,18.15,Kubiek,M056,4,4,Ada,"100,00%",Optimal
+OBS-0748,22-Nov-2026,18.15,Kubiek,M057,5,1,Tidak,"20,00%",Under estimated
+OBS-0749,22-Nov-2026,18.15,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0750,22-Nov-2026,18.15,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0751,22-Nov-2026,18.15,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0752,22-Nov-2026,18.15,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0753,22-Nov-2026,18.15,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0754,22-Nov-2026,18.30,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0755,22-Nov-2026,18.30,Kubiek,M056,4,4,Ada,"100,00%",Optimal
+OBS-0756,22-Nov-2026,18.30,Kubiek,M057,5,1,Tidak,"20,00%",Under estimated
+OBS-0757,22-Nov-2026,18.30,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0758,22-Nov-2026,18.30,Kubiek,M059,4,2,Ada,"50,00%",Optimal
+OBS-0759,22-Nov-2026,18.30,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0760,22-Nov-2026,18.30,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0761,22-Nov-2026,18.30,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0762,22-Nov-2026,18.45,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0763,22-Nov-2026,18.45,Kubiek,M056,4,4,Ada,"100,00%",Optimal
+OBS-0764,22-Nov-2026,18.45,Kubiek,M057,5,1,Tidak,"20,00%",Under estimated
+OBS-0765,22-Nov-2026,18.45,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0766,22-Nov-2026,18.45,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0767,22-Nov-2026,18.45,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0768,22-Nov-2026,18.45,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0769,22-Nov-2026,18.45,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0770,22-Nov-2026,19.00,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0771,22-Nov-2026,19.00,Kubiek,M056,4,4,Ada,"100,00%",Optimal
+OBS-0772,22-Nov-2026,19.00,Kubiek,M057,5,1,Tidak,"20,00%",Under estimated
+OBS-0773,22-Nov-2026,19.00,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0774,22-Nov-2026,19.00,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0775,22-Nov-2026,19.00,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0776,22-Nov-2026,19.00,Kubiek,M061,4,1,Ada,"25,00%",Under estimated
+OBS-0777,22-Nov-2026,19.00,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0778,22-Nov-2026,19.15,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0779,22-Nov-2026,19.15,Kubiek,M056,4,4,Ada,"100,00%",Optimal
+OBS-0780,22-Nov-2026,19.15,Kubiek,M057,5,1,Tidak,"20,00%",Under estimated
+OBS-0781,22-Nov-2026,19.15,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0782,22-Nov-2026,19.15,Kubiek,M059,4,3,Ada,"75,00%",Optimal
+OBS-0783,22-Nov-2026,19.15,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0784,22-Nov-2026,19.15,Kubiek,M061,4,2,Ada,"50,00%",Optimal
+OBS-0785,22-Nov-2026,19.15,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0786,22-Nov-2026,19.30,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0787,22-Nov-2026,19.30,Kubiek,M056,4,4,Ada,"100,00%",Optimal
+OBS-0788,22-Nov-2026,19.30,Kubiek,M057,5,1,Tidak,"20,00%",Under estimated
+OBS-0789,22-Nov-2026,19.30,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0790,22-Nov-2026,19.30,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0791,22-Nov-2026,19.30,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0792,22-Nov-2026,19.30,Kubiek,M061,4,1,Ada,"25,00%",Under estimated
+OBS-0793,22-Nov-2026,19.30,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0794,23-Nov-2026,16.00,Kubiek,M055,4,0,Ada,"0,00%",Unused
+OBS-0795,23-Nov-2026,16.00,Kubiek,M056,4,0,Ada,"0,00%",Unused
+OBS-0796,23-Nov-2026,16.00,Kubiek,M057,5,0,Tidak,"0,00%",Unused
+OBS-0797,23-Nov-2026,16.00,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0798,23-Nov-2026,16.00,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0799,23-Nov-2026,16.00,Kubiek,M060,4,1,Ada,"25,00%",Under estimated
+OBS-0800,23-Nov-2026,16.00,Kubiek,M061,4,3,Ada,"75,00%",Optimal
+OBS-0801,23-Nov-2026,16.00,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0802,23-Nov-2026,16.15,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0803,23-Nov-2026,16.15,Kubiek,M056,4,2,Ada,"50,00%",Optimal
+OBS-0804,23-Nov-2026,16.15,Kubiek,M057,5,0,Tidak,"0,00%",Unused
+OBS-0805,23-Nov-2026,16.15,Kubiek,M058,6,7,TIdak,"116,67%",Over crowded
+OBS-0806,23-Nov-2026,16.15,Kubiek,M059,4,4,Ada,"100,00%",Optimal
+OBS-0807,23-Nov-2026,16.15,Kubiek,M060,4,0,Ada,"0,00%",Unused
+OBS-0808,23-Nov-2026,16.15,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0809,23-Nov-2026,16.15,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0810,23-Nov-2026,16.30,Kubiek,M055,4,6,Ada,"150,00%",Over crowded
+OBS-0811,23-Nov-2026,16.30,Kubiek,M056,4,0,Ada,"0,00%",Unused
+OBS-0812,23-Nov-2026,16.30,Kubiek,M057,5,6,Tidak,"120,00%",Over crowded
+OBS-0813,23-Nov-2026,16.30,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0814,23-Nov-2026,16.30,Kubiek,M059,4,0,Ada,"0,00%",Unused
+OBS-0815,23-Nov-2026,16.30,Kubiek,M060,4,1,Ada,"25,00%",Under estimated
+OBS-0816,23-Nov-2026,16.30,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0817,23-Nov-2026,16.30,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0818,23-Nov-2026,16.45,Kubiek,M055,4,4,Ada,"100,00%",Optimal
+OBS-0819,23-Nov-2026,16.45,Kubiek,M056,4,0,Ada,"0,00%",Unused
+OBS-0820,23-Nov-2026,16.45,Kubiek,M057,5,0,Tidak,"0,00%",Unused
+OBS-0821,23-Nov-2026,16.45,Kubiek,M058,6,5,TIdak,"83,33%",Optimal
+OBS-0822,23-Nov-2026,16.45,Kubiek,M059,4,4,Ada,"100,00%",Optimal
+OBS-0823,23-Nov-2026,16.45,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0824,23-Nov-2026,16.45,Kubiek,M061,4,3,Ada,"75,00%",Optimal
+OBS-0825,23-Nov-2026,16.45,Kubiek,M062,4,0,Ada,"0,00%",Unused
+OBS-0826,23-Nov-2026,17.00,Kubiek,M055,4,1,Ada,"25,00%",Under estimated
+OBS-0827,23-Nov-2026,17.00,Kubiek,M056,4,1,Ada,"25,00%",Under estimated
+OBS-0828,23-Nov-2026,17.00,Kubiek,M057,5,0,Tidak,"0,00%",Unused
+OBS-0829,23-Nov-2026,17.00,Kubiek,M058,6,1,TIdak,"16,67%",Under estimated
+OBS-0830,23-Nov-2026,17.00,Kubiek,M059,4,0,Ada,"0,00%",Unused
+OBS-0831,23-Nov-2026,17.00,Kubiek,M060,4,1,Ada,"25,00%",Under estimated
+OBS-0832,23-Nov-2026,17.00,Kubiek,M061,4,2,Ada,"50,00%",Optimal
+OBS-0833,23-Nov-2026,17.00,Kubiek,M062,4,0,Ada,"0,00%",Unused
+OBS-0834,23-Nov-2026,17.15,Kubiek,M055,4,0,Ada,"0,00%",Unused
+OBS-0835,23-Nov-2026,17.15,Kubiek,M056,4,2,Ada,"50,00%",Optimal
+OBS-0836,23-Nov-2026,17.15,Kubiek,M057,5,0,Tidak,"0,00%",Unused
+OBS-0837,23-Nov-2026,17.15,Kubiek,M058,6,2,TIdak,"33,33%",Under estimated
+OBS-0838,23-Nov-2026,17.15,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0839,23-Nov-2026,17.15,Kubiek,M060,4,4,Ada,"100,00%",Optimal
+OBS-0840,23-Nov-2026,17.15,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0841,23-Nov-2026,17.15,Kubiek,M062,4,5,Ada,"125,00%",Over crowded
+OBS-0842,23-Nov-2026,17.30,Kubiek,M055,4,0,Ada,"0,00%",Unused
+OBS-0843,23-Nov-2026,17.30,Kubiek,M056,4,2,Ada,"50,00%",Optimal
+OBS-0844,23-Nov-2026,17.30,Kubiek,M057,5,5,Tidak,"100,00%",Optimal
+OBS-0845,23-Nov-2026,17.30,Kubiek,M058,6,2,TIdak,"33,33%",Under estimated
+OBS-0846,23-Nov-2026,17.30,Kubiek,M059,4,4,Ada,"100,00%",Optimal
+OBS-0847,23-Nov-2026,17.30,Kubiek,M060,4,4,Ada,"100,00%",Optimal
+OBS-0848,23-Nov-2026,17.30,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0849,23-Nov-2026,17.30,Kubiek,M062,4,0,Ada,"0,00%",Unused
+OBS-0850,23-Nov-2026,17.45,Kubiek,M055,4,3,Ada,"75,00%",Optimal
+OBS-0851,23-Nov-2026,17.45,Kubiek,M056,4,0,Ada,"0,00%",Unused
+OBS-0852,23-Nov-2026,17.45,Kubiek,M057,5,1,Tidak,"20,00%",Under estimated
+OBS-0853,23-Nov-2026,17.45,Kubiek,M058,6,2,TIdak,"33,33%",Under estimated
+OBS-0854,23-Nov-2026,17.45,Kubiek,M059,4,3,Ada,"75,00%",Optimal
+OBS-0855,23-Nov-2026,17.45,Kubiek,M060,4,4,Ada,"100,00%",Optimal
+OBS-0856,23-Nov-2026,17.45,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0857,23-Nov-2026,17.45,Kubiek,M062,4,4,Ada,"100,00%",Optimal
+OBS-0858,23-Nov-2026,18.00,Kubiek,M055,4,0,Ada,"0,00%",Unused
+OBS-0859,23-Nov-2026,18.00,Kubiek,M056,4,0,Ada,"0,00%",Unused
+OBS-0860,23-Nov-2026,18.00,Kubiek,M057,5,2,Tidak,"40,00%",Under estimated
+OBS-0861,23-Nov-2026,18.00,Kubiek,M058,6,2,TIdak,"33,33%",Under estimated
+OBS-0862,23-Nov-2026,18.00,Kubiek,M059,4,3,Ada,"75,00%",Optimal
+OBS-0863,23-Nov-2026,18.00,Kubiek,M060,4,5,Ada,"125,00%",Over crowded
+OBS-0864,23-Nov-2026,18.00,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0865,23-Nov-2026,18.00,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0866,23-Nov-2026,18.15,Kubiek,M055,4,3,Ada,"75,00%",Optimal
+OBS-0867,23-Nov-2026,18.15,Kubiek,M056,4,0,Ada,"0,00%",Unused
+OBS-0868,23-Nov-2026,18.15,Kubiek,M057,5,3,Tidak,"60,00%",Optimal
+OBS-0869,23-Nov-2026,18.15,Kubiek,M058,6,3,TIdak,"50,00%",Optimal
+OBS-0870,23-Nov-2026,18.15,Kubiek,M059,4,2,Ada,"50,00%",Optimal
+OBS-0871,23-Nov-2026,18.15,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0872,23-Nov-2026,18.15,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0873,23-Nov-2026,18.15,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0874,23-Nov-2026,18.30,Kubiek,M055,4,4,Ada,"100,00%",Optimal
+OBS-0875,23-Nov-2026,18.30,Kubiek,M056,4,0,Ada,"0,00%",Unused
+OBS-0876,23-Nov-2026,18.30,Kubiek,M057,5,2,Tidak,"40,00%",Under estimated
+OBS-0877,23-Nov-2026,18.30,Kubiek,M058,6,1,TIdak,"16,67%",Under estimated
+OBS-0878,23-Nov-2026,18.30,Kubiek,M059,4,1,Ada,"25,00%",Under estimated
+OBS-0879,23-Nov-2026,18.30,Kubiek,M060,4,1,Ada,"25,00%",Under estimated
+OBS-0880,23-Nov-2026,18.30,Kubiek,M061,4,0,Ada,"0,00%",Unused
+OBS-0881,23-Nov-2026,18.30,Kubiek,M062,4,1,Ada,"25,00%",Under estimated
+OBS-0882,23-Nov-2026,18.45,Kubiek,M055,4,1,Ada,"25,00%",Under estimated
+OBS-0883,23-Nov-2026,18.45,Kubiek,M056,4,1,Ada,"25,00%",Under estimated
+OBS-0884,23-Nov-2026,18.45,Kubiek,M057,5,0,Tidak,"0,00%",Unused
+OBS-0885,23-Nov-2026,18.45,Kubiek,M058,6,4,TIdak,"66,67%",Optimal
+OBS-0886,23-Nov-2026,18.45,Kubiek,M059,4,2,Ada,"50,00%",Optimal
+OBS-0887,23-Nov-2026,18.45,Kubiek,M060,4,1,Ada,"25,00%",Under estimated
+OBS-0888,23-Nov-2026,18.45,Kubiek,M061,4,3,Ada,"75,00%",Optimal
+OBS-0889,23-Nov-2026,18.45,Kubiek,M062,4,2,Ada,"50,00%",Optimal
+OBS-0890,23-Nov-2026,19.00,Kubiek,M055,4,4,Ada,"100,00%",Optimal
+OBS-0891,23-Nov-2026,19.00,Kubiek,M056,4,2,Ada,"50,00%",Optimal
+OBS-0892,23-Nov-2026,19.00,Kubiek,M057,5,3,Tidak,"60,00%",Optimal
+OBS-0893,23-Nov-2026,19.00,Kubiek,M058,6,0,TIdak,"0,00%",Unused
+OBS-0894,23-Nov-2026,19.00,Kubiek,M059,4,5,Ada,"125,00%",Over crowded
+OBS-0895,23-Nov-2026,19.00,Kubiek,M060,4,4,Ada,"100,00%",Optimal
+OBS-0896,23-Nov-2026,19.00,Kubiek,M061,4,1,Ada,"25,00%",Under estimated
+OBS-0897,23-Nov-2026,19.00,Kubiek,M062,4,4,Ada,"100,00%",Optimal
+OBS-0898,23-Nov-2026,19.15,Kubiek,M055,4,2,Ada,"50,00%",Optimal
+OBS-0899,23-Nov-2026,19.15,Kubiek,M056,4,4,Ada,"100,00%",Optimal
+OBS-0900,23-Nov-2026,19.15,Kubiek,M057,5,4,Tidak,"80,00%",Optimal
+OBS-0901,23-Nov-2026,19.15,Kubiek,M058,6,4,TIdak,"66,67%",Optimal
+OBS-0902,23-Nov-2026,19.15,Kubiek,M059,4,0,Ada,"0,00%",Unused
+OBS-0903,23-Nov-2026,19.15,Kubiek,M060,4,4,Ada,"100,00%",Optimal
+OBS-0904,23-Nov-2026,19.15,Kubiek,M061,4,4,Ada,"100,00%",Optimal
+OBS-0905,23-Nov-2026,19.15,Kubiek,M062,4,1,Ada,"25,00%",Under estimated
+OBS-0906,23-Nov-2026,19.30,Kubiek,M055,4,4,Ada,"100,00%",Optimal
+OBS-0907,23-Nov-2026,19.30,Kubiek,M056,4,2,Ada,"50,00%",Optimal
+OBS-0908,23-Nov-2026,19.30,Kubiek,M057,5,2,Tidak,"40,00%",Under estimated
+OBS-0909,23-Nov-2026,19.30,Kubiek,M058,6,1,TIdak,"16,67%",Under estimated
+OBS-0910,23-Nov-2026,19.30,Kubiek,M059,4,2,Ada,"50,00%",Optimal
+OBS-0911,23-Nov-2026,19.30,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0912,23-Nov-2026,19.30,Kubiek,M061,4,3,Ada,"75,00%",Optimal
+OBS-0913,23-Nov-2026,19.30,Kubiek,M062,4,1,Ada,"25,00%",Under estimated
+OBS-0914,23-Nov-2026,19.45,Kubiek,M055,4,0,Ada,"0,00%",Unused
+OBS-0915,23-Nov-2026,19.45,Kubiek,M056,4,1,Ada,"25,00%",Under estimated
+OBS-0916,23-Nov-2026,19.45,Kubiek,M057,5,5,Tidak,"100,00%",Optimal
+OBS-0917,23-Nov-2026,19.45,Kubiek,M058,6,2,TIdak,"33,33%",Under estimated
+OBS-0918,23-Nov-2026,19.45,Kubiek,M059,4,2,Ada,"50,00%",Optimal
+OBS-0919,23-Nov-2026,19.45,Kubiek,M060,4,2,Ada,"50,00%",Optimal
+OBS-0920,23-Nov-2026,19.45,Kubiek,M061,4,1,Ada,"25,00%",Under estimated
+OBS-0921,23-Nov-2026,19.45,Kubiek,M062,4,1,Ada,"25,00%",Under estimated
+OBS-0922,24-Nov-2026,16.00,1815,M038,4,0,Ada,"0,00%",Unused
+OBS-0923,24-Nov-2026,16.00,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0924,24-Nov-2026,16.00,1815,M040,4,4,Ada,"100,00%",Optimal
+OBS-0925,24-Nov-2026,16.00,1815,M041,4,1,Ada,"25,00%",Under estimated
+OBS-0926,24-Nov-2026,16.00,1815,M042,4,0,Ada,"0,00%",Unused
+OBS-0927,24-Nov-2026,16.00,1815,M043,4,0,Ada,"0,00%",Unused
+OBS-0928,24-Nov-2026,16.00,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0929,24-Nov-2026,16.00,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0930,24-Nov-2026,16.00,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0931,24-Nov-2026,16.00,1815,M047,2,2,Tidak,"100,00%",Optimal
+OBS-0932,24-Nov-2026,16.00,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0933,24-Nov-2026,16.00,1815,M049,2,1,Ada,"50,00%",Optimal
+OBS-0934,24-Nov-2026,16.00,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-0935,24-Nov-2026,16.00,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-0936,24-Nov-2026,16.00,1815,M052,8,2,Ada,"25,00%",Under estimated
+OBS-0937,24-Nov-2026,16.00,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0938,24-Nov-2026,16.00,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0939,24-Nov-2026,16.15,1815,M038,4,0,Ada,"0,00%",Unused
+OBS-0940,24-Nov-2026,16.15,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0941,24-Nov-2026,16.15,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-0942,24-Nov-2026,16.15,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0943,24-Nov-2026,16.15,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0944,24-Nov-2026,16.15,1815,M043,4,0,Ada,"0,00%",Unused
+OBS-0945,24-Nov-2026,16.15,1815,M044,4,0,Ada,"0,00%",Unused
+OBS-0946,24-Nov-2026,16.15,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0947,24-Nov-2026,16.15,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-0948,24-Nov-2026,16.15,1815,M047,2,1,Tidak,"50,00%",Optimal
+OBS-0949,24-Nov-2026,16.15,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0950,24-Nov-2026,16.15,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0951,24-Nov-2026,16.15,1815,M050,4,2,Ada,"50,00%",Optimal
+OBS-0952,24-Nov-2026,16.15,1815,M051,2,1,Ada,"50,00%",Optimal
+OBS-0953,24-Nov-2026,16.15,1815,M052,8,1,Ada,"12,50%",Under estimated
+OBS-0954,24-Nov-2026,16.15,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0955,24-Nov-2026,16.15,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0956,24-Nov-2026,16.30,1815,M038,4,2,Ada,"50,00%",Optimal
+OBS-0957,24-Nov-2026,16.30,1815,M039,4,1,Ada,"25,00%",Under estimated
+OBS-0958,24-Nov-2026,16.30,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-0959,24-Nov-2026,16.30,1815,M041,4,2,Ada,"50,00%",Optimal
+OBS-0960,24-Nov-2026,16.30,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-0961,24-Nov-2026,16.30,1815,M043,4,0,Ada,"0,00%",Unused
+OBS-0962,24-Nov-2026,16.30,1815,M044,4,4,Ada,"100,00%",Optimal
+OBS-0963,24-Nov-2026,16.30,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-0964,24-Nov-2026,16.30,1815,M046,4,1,Ada,"25,00%",Under estimated
+OBS-0965,24-Nov-2026,16.30,1815,M047,2,1,Tidak,"50,00%",Optimal
+OBS-0966,24-Nov-2026,16.30,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0967,24-Nov-2026,16.30,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0968,24-Nov-2026,16.30,1815,M050,4,3,Ada,"75,00%",Optimal
+OBS-0969,24-Nov-2026,16.30,1815,M051,2,2,Ada,"100,00%",Optimal
+OBS-0970,24-Nov-2026,16.30,1815,M052,8,2,Ada,"25,00%",Under estimated
+OBS-0971,24-Nov-2026,16.30,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0972,24-Nov-2026,16.30,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0973,24-Nov-2026,16.45,1815,M038,4,0,Ada,"0,00%",Unused
+OBS-0974,24-Nov-2026,16.45,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0975,24-Nov-2026,16.45,1815,M040,4,1,Ada,"25,00%",Under estimated
+OBS-0976,24-Nov-2026,16.45,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0977,24-Nov-2026,16.45,1815,M042,4,0,Ada,"0,00%",Unused
+OBS-0978,24-Nov-2026,16.45,1815,M043,4,0,Ada,"0,00%",Unused
+OBS-0979,24-Nov-2026,16.45,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-0980,24-Nov-2026,16.45,1815,M045,2,1,Tidak,"50,00%",Optimal
+OBS-0981,24-Nov-2026,16.45,1815,M046,4,1,Ada,"25,00%",Under estimated
+OBS-0982,24-Nov-2026,16.45,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-0983,24-Nov-2026,16.45,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-0984,24-Nov-2026,16.45,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-0985,24-Nov-2026,16.45,1815,M050,4,2,Ada,"50,00%",Optimal
+OBS-0986,24-Nov-2026,16.45,1815,M051,2,1,Ada,"50,00%",Optimal
+OBS-0987,24-Nov-2026,16.45,1815,M052,8,0,Ada,"0,00%",Unused
+OBS-0988,24-Nov-2026,16.45,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-0989,24-Nov-2026,16.45,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-0990,24-Nov-2026,17.00,1815,M038,4,4,Ada,"100,00%",Optimal
+OBS-0991,24-Nov-2026,17.00,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-0992,24-Nov-2026,17.00,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-0993,24-Nov-2026,17.00,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-0994,24-Nov-2026,17.00,1815,M042,4,0,Ada,"0,00%",Unused
+OBS-0995,24-Nov-2026,17.00,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-0996,24-Nov-2026,17.00,1815,M044,4,4,Ada,"100,00%",Optimal
+OBS-0997,24-Nov-2026,17.00,1815,M045,2,1,Tidak,"50,00%",Optimal
+OBS-0998,24-Nov-2026,17.00,1815,M046,4,4,Ada,"100,00%",Optimal
+OBS-0999,24-Nov-2026,17.00,1815,M047,2,1,Tidak,"50,00%",Optimal
+OBS-1000,24-Nov-2026,17.00,1815,M048,4,1,Ada,"25,00%",Under estimated
+OBS-1001,24-Nov-2026,17.00,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-1002,24-Nov-2026,17.00,1815,M050,4,1,Ada,"25,00%",Under estimated
+OBS-1003,24-Nov-2026,17.00,1815,M051,2,1,Ada,"50,00%",Optimal
+OBS-1004,24-Nov-2026,17.00,1815,M052,8,2,Ada,"25,00%",Under estimated
+OBS-1005,24-Nov-2026,17.00,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-1006,24-Nov-2026,17.00,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-1007,24-Nov-2026,17.15,1815,M038,4,0,Ada,"0,00%",Unused
+OBS-1008,24-Nov-2026,17.15,1815,M039,4,3,Ada,"75,00%",Optimal
+OBS-1009,24-Nov-2026,17.15,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-1010,24-Nov-2026,17.15,1815,M041,4,4,Ada,"100,00%",Optimal
+OBS-1011,24-Nov-2026,17.15,1815,M042,4,0,Ada,"0,00%",Unused
+OBS-1012,24-Nov-2026,17.15,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-1013,24-Nov-2026,17.15,1815,M044,4,1,Ada,"25,00%",Under estimated
+OBS-1014,24-Nov-2026,17.15,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-1015,24-Nov-2026,17.15,1815,M046,4,1,Ada,"25,00%",Under estimated
+OBS-1016,24-Nov-2026,17.15,1815,M047,2,2,Tidak,"100,00%",Optimal
+OBS-1017,24-Nov-2026,17.15,1815,M048,4,1,Ada,"25,00%",Under estimated
+OBS-1018,24-Nov-2026,17.15,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-1019,24-Nov-2026,17.15,1815,M050,4,3,Ada,"75,00%",Optimal
+OBS-1020,24-Nov-2026,17.15,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-1021,24-Nov-2026,17.15,1815,M052,8,0,Ada,"0,00%",Unused
+OBS-1022,24-Nov-2026,17.15,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-1023,24-Nov-2026,17.15,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-1024,24-Nov-2026,17.30,1815,M038,4,1,Ada,"25,00%",Under estimated
+OBS-1025,24-Nov-2026,17.30,1815,M039,4,2,Ada,"50,00%",Optimal
+OBS-1026,24-Nov-2026,17.30,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-1027,24-Nov-2026,17.30,1815,M041,4,3,Ada,"75,00%",Optimal
+OBS-1028,24-Nov-2026,17.30,1815,M042,4,4,Ada,"100,00%",Optimal
+OBS-1029,24-Nov-2026,17.30,1815,M043,4,1,Ada,"25,00%",Under estimated
+OBS-1030,24-Nov-2026,17.30,1815,M044,4,1,Ada,"25,00%",Under estimated
+OBS-1031,24-Nov-2026,17.30,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-1032,24-Nov-2026,17.30,1815,M046,4,4,Ada,"100,00%",Optimal
+OBS-1033,24-Nov-2026,17.30,1815,M047,2,2,Tidak,"100,00%",Optimal
+OBS-1034,24-Nov-2026,17.30,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-1035,24-Nov-2026,17.30,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-1036,24-Nov-2026,17.30,1815,M050,4,1,Ada,"25,00%",Under estimated
+OBS-1037,24-Nov-2026,17.30,1815,M051,2,1,Ada,"50,00%",Optimal
+OBS-1038,24-Nov-2026,17.30,1815,M052,8,9,Ada,"112,50%",Over crowded
+OBS-1039,24-Nov-2026,17.30,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-1040,24-Nov-2026,17.30,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-1041,24-Nov-2026,17.45,1815,M038,4,3,Ada,"75,00%",Optimal
+OBS-1042,24-Nov-2026,17.45,1815,M039,4,1,Ada,"25,00%",Under estimated
+OBS-1043,24-Nov-2026,17.45,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-1044,24-Nov-2026,17.45,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-1045,24-Nov-2026,17.45,1815,M042,4,4,Ada,"100,00%",Optimal
+OBS-1046,24-Nov-2026,17.45,1815,M043,4,2,Ada,"50,00%",Optimal
+OBS-1047,24-Nov-2026,17.45,1815,M044,4,5,Ada,"125,00%",Over crowded
+OBS-1048,24-Nov-2026,17.45,1815,M045,2,1,Tidak,"50,00%",Optimal
+OBS-1049,24-Nov-2026,17.45,1815,M046,4,2,Ada,"50,00%",Optimal
+OBS-1050,24-Nov-2026,17.45,1815,M047,2,2,Tidak,"100,00%",Optimal
+OBS-1051,24-Nov-2026,17.45,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-1052,24-Nov-2026,17.45,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-1053,24-Nov-2026,17.45,1815,M050,4,3,Ada,"75,00%",Optimal
+OBS-1054,24-Nov-2026,17.45,1815,M051,2,1,Ada,"50,00%",Optimal
+OBS-1055,24-Nov-2026,17.45,1815,M052,8,8,Ada,"100,00%",Optimal
+OBS-1056,24-Nov-2026,17.45,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-1057,24-Nov-2026,17.45,1815,M054,8,1,Ada,"12,50%",Under estimated
+OBS-1058,24-Nov-2026,18.00,1815,M038,4,1,Ada,"25,00%",Under estimated
+OBS-1059,24-Nov-2026,18.00,1815,M039,4,2,Ada,"50,00%",Optimal
+OBS-1060,24-Nov-2026,18.00,1815,M040,4,0,Ada,"0,00%",Unused
+OBS-1061,24-Nov-2026,18.00,1815,M041,4,2,Ada,"50,00%",Optimal
+OBS-1062,24-Nov-2026,18.00,1815,M042,4,0,Ada,"0,00%",Unused
+OBS-1063,24-Nov-2026,18.00,1815,M043,4,0,Ada,"0,00%",Unused
+OBS-1064,24-Nov-2026,18.00,1815,M044,4,0,Ada,"0,00%",Unused
+OBS-1065,24-Nov-2026,18.00,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-1066,24-Nov-2026,18.00,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-1067,24-Nov-2026,18.00,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-1068,24-Nov-2026,18.00,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-1069,24-Nov-2026,18.00,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-1070,24-Nov-2026,18.00,1815,M050,4,2,Ada,"50,00%",Optimal
+OBS-1071,24-Nov-2026,18.00,1815,M051,2,2,Ada,"100,00%",Optimal
+OBS-1072,24-Nov-2026,18.00,1815,M052,8,0,Ada,"0,00%",Unused
+OBS-1073,24-Nov-2026,18.00,1815,M053,8,2,Ada,"25,00%",Under estimated
+OBS-1074,24-Nov-2026,18.00,1815,M054,8,3,Ada,"37,50%",Under estimated
+OBS-1075,24-Nov-2026,18.15,1815,M038,4,0,Ada,"0,00%",Unused
+OBS-1076,24-Nov-2026,18.15,1815,M039,4,2,Ada,"50,00%",Optimal
+OBS-1077,24-Nov-2026,18.15,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-1078,24-Nov-2026,18.15,1815,M041,4,2,Ada,"50,00%",Optimal
+OBS-1079,24-Nov-2026,18.15,1815,M042,4,5,Ada,"125,00%",Over crowded
+OBS-1080,24-Nov-2026,18.15,1815,M043,4,0,Ada,"0,00%",Unused
+OBS-1081,24-Nov-2026,18.15,1815,M044,4,1,Ada,"25,00%",Under estimated
+OBS-1082,24-Nov-2026,18.15,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-1083,24-Nov-2026,18.15,1815,M046,4,2,Ada,"50,00%",Optimal
+OBS-1084,24-Nov-2026,18.15,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-1085,24-Nov-2026,18.15,1815,M048,4,2,Ada,"50,00%",Optimal
+OBS-1086,24-Nov-2026,18.15,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-1087,24-Nov-2026,18.15,1815,M050,4,2,Ada,"50,00%",Optimal
+OBS-1088,24-Nov-2026,18.15,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-1089,24-Nov-2026,18.15,1815,M052,8,7,Ada,"87,50%",Optimal
+OBS-1090,24-Nov-2026,18.15,1815,M053,8,6,Ada,"75,00%",Optimal
+OBS-1091,24-Nov-2026,18.15,1815,M054,8,1,Ada,"12,50%",Under estimated
+OBS-1092,24-Nov-2026,18.30,1815,M038,4,0,Ada,"0,00%",Unused
+OBS-1093,24-Nov-2026,18.30,1815,M039,4,4,Ada,"100,00%",Optimal
+OBS-1094,24-Nov-2026,18.30,1815,M040,4,1,Ada,"25,00%",Under estimated
+OBS-1095,24-Nov-2026,18.30,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-1096,24-Nov-2026,18.30,1815,M042,4,3,Ada,"75,00%",Optimal
+OBS-1097,24-Nov-2026,18.30,1815,M043,4,1,Ada,"25,00%",Under estimated
+OBS-1098,24-Nov-2026,18.30,1815,M044,4,2,Ada,"50,00%",Optimal
+OBS-1099,24-Nov-2026,18.30,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-1100,24-Nov-2026,18.30,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-1101,24-Nov-2026,18.30,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-1102,24-Nov-2026,18.30,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-1103,24-Nov-2026,18.30,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-1104,24-Nov-2026,18.30,1815,M050,4,1,Ada,"25,00%",Under estimated
+OBS-1105,24-Nov-2026,18.30,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-1106,24-Nov-2026,18.30,1815,M052,8,7,Ada,"87,50%",Optimal
+OBS-1107,24-Nov-2026,18.30,1815,M053,8,1,Ada,"12,50%",Under estimated
+OBS-1108,24-Nov-2026,18.30,1815,M054,8,1,Ada,"12,50%",Under estimated
+OBS-1109,24-Nov-2026,18.45,1815,M038,4,0,Ada,"0,00%",Unused
+OBS-1110,24-Nov-2026,18.45,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-1111,24-Nov-2026,18.45,1815,M040,4,1,Ada,"25,00%",Under estimated
+OBS-1112,24-Nov-2026,18.45,1815,M041,4,4,Ada,"100,00%",Optimal
+OBS-1113,24-Nov-2026,18.45,1815,M042,4,0,Ada,"0,00%",Unused
+OBS-1114,24-Nov-2026,18.45,1815,M043,4,1,Ada,"25,00%",Under estimated
+OBS-1115,24-Nov-2026,18.45,1815,M044,4,4,Ada,"100,00%",Optimal
+OBS-1116,24-Nov-2026,18.45,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-1117,24-Nov-2026,18.45,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-1118,24-Nov-2026,18.45,1815,M047,2,1,Tidak,"50,00%",Optimal
+OBS-1119,24-Nov-2026,18.45,1815,M048,4,2,Ada,"50,00%",Optimal
+OBS-1120,24-Nov-2026,18.45,1815,M049,2,2,Ada,"100,00%",Optimal
+OBS-1121,24-Nov-2026,18.45,1815,M050,4,2,Ada,"50,00%",Optimal
+OBS-1122,24-Nov-2026,18.45,1815,M051,2,2,Ada,"100,00%",Optimal
+OBS-1123,24-Nov-2026,18.45,1815,M052,8,8,Ada,"100,00%",Optimal
+OBS-1124,24-Nov-2026,18.45,1815,M053,8,1,Ada,"12,50%",Under estimated
+OBS-1125,24-Nov-2026,18.45,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-1126,24-Nov-2026,19.00,1815,M038,4,0,Ada,"0,00%",Unused
+OBS-1127,24-Nov-2026,19.00,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-1128,24-Nov-2026,19.00,1815,M040,4,1,Ada,"25,00%",Under estimated
+OBS-1129,24-Nov-2026,19.00,1815,M041,4,4,Ada,"100,00%",Optimal
+OBS-1130,24-Nov-2026,19.00,1815,M042,4,3,Ada,"75,00%",Optimal
+OBS-1131,24-Nov-2026,19.00,1815,M043,4,3,Ada,"75,00%",Optimal
+OBS-1132,24-Nov-2026,19.00,1815,M044,4,1,Ada,"25,00%",Under estimated
+OBS-1133,24-Nov-2026,19.00,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-1134,24-Nov-2026,19.00,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-1135,24-Nov-2026,19.00,1815,M047,2,1,Tidak,"50,00%",Optimal
+OBS-1136,24-Nov-2026,19.00,1815,M048,4,0,Ada,"0,00%",Unused
+OBS-1137,24-Nov-2026,19.00,1815,M049,2,1,Ada,"50,00%",Optimal
+OBS-1138,24-Nov-2026,19.00,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-1139,24-Nov-2026,19.00,1815,M051,2,2,Ada,"100,00%",Optimal
+OBS-1140,24-Nov-2026,19.00,1815,M052,8,0,Ada,"0,00%",Unused
+OBS-1141,24-Nov-2026,19.00,1815,M053,8,7,Ada,"87,50%",Optimal
+OBS-1142,24-Nov-2026,19.00,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-1143,24-Nov-2026,19.15,1815,M038,4,6,Ada,"150,00%",Over crowded
+OBS-1144,24-Nov-2026,19.15,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-1145,24-Nov-2026,19.15,1815,M040,4,1,Ada,"25,00%",Under estimated
+OBS-1146,24-Nov-2026,19.15,1815,M041,4,0,Ada,"0,00%",Unused
+OBS-1147,24-Nov-2026,19.15,1815,M042,4,1,Ada,"25,00%",Under estimated
+OBS-1148,24-Nov-2026,19.15,1815,M043,4,0,Ada,"0,00%",Unused
+OBS-1149,24-Nov-2026,19.15,1815,M044,4,1,Ada,"25,00%",Under estimated
+OBS-1150,24-Nov-2026,19.15,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-1151,24-Nov-2026,19.15,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-1152,24-Nov-2026,19.15,1815,M047,2,2,Tidak,"100,00%",Optimal
+OBS-1153,24-Nov-2026,19.15,1815,M048,4,2,Ada,"50,00%",Optimal
+OBS-1154,24-Nov-2026,19.15,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-1155,24-Nov-2026,19.15,1815,M050,4,1,Ada,"25,00%",Under estimated
+OBS-1156,24-Nov-2026,19.15,1815,M051,2,2,Ada,"100,00%",Optimal
+OBS-1157,24-Nov-2026,19.15,1815,M052,8,0,Ada,"0,00%",Unused
+OBS-1158,24-Nov-2026,19.15,1815,M053,8,7,Ada,"87,50%",Optimal
+OBS-1159,24-Nov-2026,19.15,1815,M054,8,0,Ada,"0,00%",Unused
+OBS-1160,24-Nov-2026,19.30,1815,M038,4,0,Ada,"0,00%",Unused
+OBS-1161,24-Nov-2026,19.30,1815,M039,4,1,Ada,"25,00%",Under estimated
+OBS-1162,24-Nov-2026,19.30,1815,M040,4,2,Ada,"50,00%",Optimal
+OBS-1163,24-Nov-2026,19.30,1815,M041,4,3,Ada,"75,00%",Optimal
+OBS-1164,24-Nov-2026,19.30,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-1165,24-Nov-2026,19.30,1815,M043,4,0,Ada,"0,00%",Unused
+OBS-1166,24-Nov-2026,19.30,1815,M044,4,0,Ada,"0,00%",Unused
+OBS-1167,24-Nov-2026,19.30,1815,M045,2,0,Tidak,"0,00%",Unused
+OBS-1168,24-Nov-2026,19.30,1815,M046,4,0,Ada,"0,00%",Unused
+OBS-1169,24-Nov-2026,19.30,1815,M047,2,1,Tidak,"50,00%",Optimal
+OBS-1170,24-Nov-2026,19.30,1815,M048,4,1,Ada,"25,00%",Under estimated
+OBS-1171,24-Nov-2026,19.30,1815,M049,2,0,Ada,"0,00%",Unused
+OBS-1172,24-Nov-2026,19.30,1815,M050,4,0,Ada,"0,00%",Unused
+OBS-1173,24-Nov-2026,19.30,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-1174,24-Nov-2026,19.30,1815,M052,8,10,Ada,"125,00%",Over crowded
+OBS-1175,24-Nov-2026,19.30,1815,M053,8,1,Ada,"12,50%",Under estimated
+OBS-1176,24-Nov-2026,19.30,1815,M054,8,8,Ada,"100,00%",Optimal
+OBS-1177,24-Nov-2026,19.45,1815,M038,4,0,Ada,"0,00%",Unused
+OBS-1178,24-Nov-2026,19.45,1815,M039,4,0,Ada,"0,00%",Unused
+OBS-1179,24-Nov-2026,19.45,1815,M040,4,1,Ada,"25,00%",Under estimated
+OBS-1180,24-Nov-2026,19.45,1815,M041,4,1,Ada,"25,00%",Under estimated
+OBS-1181,24-Nov-2026,19.45,1815,M042,4,2,Ada,"50,00%",Optimal
+OBS-1182,24-Nov-2026,19.45,1815,M043,4,0,Ada,"0,00%",Unused
+OBS-1183,24-Nov-2026,19.45,1815,M044,4,0,Ada,"0,00%",Unused
+OBS-1184,24-Nov-2026,19.45,1815,M045,2,1,Tidak,"50,00%",Optimal
+OBS-1185,24-Nov-2026,19.45,1815,M046,4,5,Ada,"125,00%",Over crowded
+OBS-1186,24-Nov-2026,19.45,1815,M047,2,0,Tidak,"0,00%",Unused
+OBS-1187,24-Nov-2026,19.45,1815,M048,4,1,Ada,"25,00%",Under estimated
+OBS-1188,24-Nov-2026,19.45,1815,M049,2,1,Ada,"50,00%",Optimal
+OBS-1189,24-Nov-2026,19.45,1815,M050,4,1,Ada,"25,00%",Under estimated
+OBS-1190,24-Nov-2026,19.45,1815,M051,2,0,Ada,"0,00%",Unused
+OBS-1191,24-Nov-2026,19.45,1815,M052,8,1,Ada,"12,50%",Under estimated
+OBS-1192,24-Nov-2026,19.45,1815,M053,8,0,Ada,"0,00%",Unused
+OBS-1193,24-Nov-2026,19.45,1815,M054,8,4,Ada,"50,00%",Optimal
