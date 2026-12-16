@@ -40,10 +40,10 @@ Analisis dalam proyek ini menggunakan **data primer hasil observasi langsung** s
 ## Pratinjau Visual
 
 ### Dashboard Interaktif (Streamlit + Plotly)
-![Pratinjau Dashboard Interaktif](assets/dashboard_preview.png)
+![Pratinjau Dashboard Interaktif](assets/DASHBOARD.png)
 
 ### Poster Infografis A3 Cetak
-![Poster A3 Efisiensi Meja Coffee Shop](assets/poster_a3.png)
+![Poster A3 Efisiensi Meja Coffee Shop](assets/POSTER.png)
 
 ---
 
@@ -62,8 +62,8 @@ Analisis dalam proyek ini menggunakan **data primer hasil observasi langsung** s
 │   ├── EDA.ipynb               # Exploratory Data Analysis dan audit kualitas data
 │   └── Insight_Discovery.ipynb # Pengujian kuantitatif dan validasi 4 temuan kunci
 └── assets/
-    ├── dashboard_preview.png   # Tangkapan layar dashboard final
-    └── poster_a3.png           # Ekspor poster A3 final
+    ├── DASHBOARD.png   # Tangkapan layar dashboard final
+    └── POSTER.png           # Ekspor poster A3 final
 ```
 
 ---
